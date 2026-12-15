@@ -1,0 +1,357 @@
+[
+ {
+  "name": "[desktop] trang chủ hiển thị",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "[desktop] không tràn ngang",
+  "pass": true,
+  "note": "scrollWidth=1280"
+ },
+ {
+  "name": "[desktop] sidebar hiển thị",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "điều hướng: Học từ vựng",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "điều hướng: Học ngữ pháp",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "điều hướng: Luyện tập",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "điều hướng: Kiểm tra kiến thức",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "điều hướng: Tiến độ học tập",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "điều hướng: Trang chủ",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "12 chủ đề từ vựng",
+  "pass": true,
+  "note": "12"
+ },
+ {
+  "name": "chủ đề Food có 20 từ",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "thẻ từ có IPA, nghĩa, ví dụ, hình",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "có nút phát âm",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "trình duyệt hỗ trợ speechSynthesis",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "đánh dấu yêu thích",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "đặt trạng thái Đã thuộc",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "lọc theo trạng thái Đã thuộc",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "flashcard lật",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "mặt sau hiển thị đúng sau khi lật",
+  "pass": true,
+  "note": "matrix(1, 0, 0, 1, 0, 0)"
+ },
+ {
+  "name": "flashcard chuyển thẻ tiếp",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "chế độ Đoán nghĩa: chấm điểm khớp",
+  "pass": true,
+  "note": "2 vs 2"
+ },
+ {
+  "name": "chế độ Điền từ: chấm điểm khớp",
+  "pass": true,
+  "note": "0 vs 0"
+ },
+ {
+  "name": "chế độ Nghe & chọn: chấm điểm khớp",
+  "pass": true,
+  "note": "4 vs 4"
+ },
+ {
+  "name": "chế độ Ôn tập: chấm điểm khớp",
+  "pass": true,
+  "note": "1 vs 1"
+ },
+ {
+  "name": "16 bài ngữ pháp",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "bài ngữ pháp có mục Giải thích",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "bài ngữ pháp có mục Công thức",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "bài ngữ pháp có mục Cách sử dụng",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "bài ngữ pháp có mục Ví dụ",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "bài ngữ pháp có mục Lỗi sai thường gặp",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "bài ngữ pháp có mục Bài tập thực hành",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "bài tập ngữ pháp có kết quả",
+  "pass": true,
+  "note": "{'Chọn đáp án đúng', 'Dịch sang tiếng Anh', 'Điền vào chỗ trống', 'Trắc nghiệm', 'Sắp xếp câu'}"
+ },
+ {
+  "name": "nút làm lại hoạt động",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "làm lại bắt đầu từ câu 1",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "luyện tập \"Tổng hợp\": 10 câu, chấm điểm khớp, danh sách sai khớp",
+  "pass": true,
+  "note": "total=10 correct=1/1 wrong=9 types={'Chọn đáp án đúng', 'Dịch sang tiếng Anh', 'Trắc nghiệm', 'Sắp xếp câu', 'Nghe và chọn'}"
+ },
+ {
+  "name": "luyện tập \"Trắc nghiệm 4 đáp án\": 10 câu, chấm điểm khớp, danh sách sai khớp",
+  "pass": true,
+  "note": "total=10 correct=0/0 wrong=10 types={'Trắc nghiệm'}"
+ },
+ {
+  "name": "luyện tập \"Điền từ vào chỗ trống\": 10 câu, chấm điểm khớp, danh sách sai khớp",
+  "pass": true,
+  "note": "total=10 correct=0/0 wrong=10 types={'Điền vào chỗ trống'}"
+ },
+ {
+  "name": "luyện tập \"Nối từ với nghĩa\": 10 câu, chấm điểm khớp, danh sách sai khớp",
+  "pass": true,
+  "note": "total=10 correct=0/0 wrong=10 types={'Nối từ'}"
+ },
+ {
+  "name": "luyện tập \"Sắp xếp câu\": 10 câu, chấm điểm khớp, danh sách sai khớp",
+  "pass": true,
+  "note": "total=10 correct=0/0 wrong=10 types={'Sắp xếp câu'}"
+ },
+ {
+  "name": "luyện tập \"Chọn đáp án đúng\": 10 câu, chấm điểm khớp, danh sách sai khớp",
+  "pass": true,
+  "note": "total=10 correct=2/2 wrong=8 types={'Chọn đáp án đúng'}"
+ },
+ {
+  "name": "luyện tập \"Dịch Việt → Anh\": 10 câu, chấm điểm khớp, danh sách sai khớp",
+  "pass": true,
+  "note": "total=10 correct=0/0 wrong=10 types={'Dịch sang tiếng Anh'}"
+ },
+ {
+  "name": "luyện tập \"Nghe và chọn từ\": 10 câu, chấm điểm khớp, danh sách sai khớp",
+  "pass": true,
+  "note": "total=10 correct=5/5 wrong=5 types={'Nghe và chọn'}"
+ },
+ {
+  "name": "bấm lại menu Luyện tập khi đang xem kết quả → về màn hình chọn bài",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "chấm đúng câu gõ tay (kể cả viết tắt, chữ hoa, dấu câu)",
+  "pass": true,
+  "note": "2"
+ },
+ {
+  "name": "kiểm tra Tổng hợp (từ vựng + ngữ pháp) 10 câu: tổng/đúng/sai/điểm chính xác",
+  "pass": true,
+  "note": "total=10 correct=1 score=1 types=['Dịch sang tiếng Anh', 'Nghe và chọn', 'Sắp xếp câu', 'Trắc nghiệm', 'Điền vào chỗ trống']"
+ },
+ {
+  "name": "  có gợi ý bài cần ôn",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "kiểm tra Ngữ pháp tổng hợp 20 câu: tổng/đúng/sai/điểm chính xác",
+  "pass": true,
+  "note": "total=20 correct=0 score=0 types=['Chọn đáp án đúng', 'Dịch sang tiếng Anh', 'Sắp xếp câu', 'Trắc nghiệm', 'Điền vào chỗ trống']"
+ },
+ {
+  "name": "  có gợi ý bài cần ôn",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "kiểm tra Từ vựng: Animals – Động vật 30 câu: tổng/đúng/sai/điểm chính xác",
+  "pass": true,
+  "note": "total=30 correct=8 score=2.7 types=['Nghe và chọn', 'Nối từ', 'Sắp xếp câu', 'Trắc nghiệm', 'Điền vào chỗ trống']"
+ },
+ {
+  "name": "  có gợi ý bài cần ôn",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "tải lại trang không mất dữ liệu",
+  "pass": true,
+  "note": "100 từ đã học 1 từ đã thuộc 1/16 bài ngữ pháp 12 bài tập đã làm 1 điểm trung bình 🔥 1 ngày liên tiếp"
+ },
+ {
+  "name": "LocalStorage có dữ liệu tiến độ",
+  "pass": true,
+  "note": "words=100 attempts=12"
+ },
+ {
+  "name": "lịch sử học tập hiển thị",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "bảng điểm kiểm tra có 3 dòng",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "chuỗi ngày học = 1",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "lưu mục tiêu mỗi ngày",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "trang chủ phản ánh mục tiêu mới",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "ôn tập từ đã học mở được",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "trang từ yêu thích có 1 từ",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "đường dẫn sai → trang 404 thân thiện",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "xóa dữ liệu và đặt lại tiến độ",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "[mobile] trang chủ hiển thị",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "[mobile] không tràn ngang",
+  "pass": true,
+  "note": "scrollWidth=375"
+ },
+ {
+  "name": "[mobile] thanh điều hướng dưới hiển thị",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "[mobile] điều hướng Từ vựng",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "[mobile] điều hướng Ngữ pháp",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "[mobile] điều hướng Luyện tập",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "[mobile] điều hướng Kiểm tra",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "name": "[mobile] trang từ vựng không tràn ngang",
+  "pass": true,
+  "note": "375"
+ },
+ {
+  "name": "[mobile] bài nối từ không tràn ngang",
+  "pass": true,
+  "note": "375"
+ },
+ {
+  "name": "không có lỗi JavaScript",
+  "pass": true,
+  "note": ""
+ }
+]

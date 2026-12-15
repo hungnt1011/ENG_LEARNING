@@ -1,0 +1,74 @@
+[
+  {
+    "id": "family",
+    "name": "Family",
+    "nameVi": "Gia đình",
+    "emoji": "👨‍👩‍👧"
+  },
+  {
+    "id": "school",
+    "name": "School",
+    "nameVi": "Trường học",
+    "emoji": "🏫"
+  },
+  {
+    "id": "animals",
+    "name": "Animals",
+    "nameVi": "Động vật",
+    "emoji": "🐾"
+  },
+  {
+    "id": "food",
+    "name": "Food and Drinks",
+    "nameVi": "Đồ ăn và thức uống",
+    "emoji": "🍎"
+  },
+  {
+    "id": "colors",
+    "name": "Colors",
+    "nameVi": "Màu sắc",
+    "emoji": "🎨"
+  },
+  {
+    "id": "numbers",
+    "name": "Numbers",
+    "nameVi": "Số đếm",
+    "emoji": "🔢"
+  },
+  {
+    "id": "jobs",
+    "name": "Jobs",
+    "nameVi": "Nghề nghiệp",
+    "emoji": "💼"
+  },
+  {
+    "id": "weather",
+    "name": "Weather",
+    "nameVi": "Thời tiết",
+    "emoji": "⛅"
+  },
+  {
+    "id": "daily",
+    "name": "Daily Activities",
+    "nameVi": "Hoạt động hàng ngày",
+    "emoji": "⏰"
+  },
+  {
+    "id": "transport",
+    "name": "Transportation",
+    "nameVi": "Phương tiện giao thông",
+    "emoji": "🚌"
+  },
+  {
+    "id": "sports",
+    "name": "Sports",
+    "nameVi": "Thể thao",
+    "emoji": "⚽"
+  },
+  {
+    "id": "nature",
+    "name": "Nature",
+    "nameVi": "Thiên nhiên",
+    "emoji": "🌳"
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "id": "to-be",
+    "order": 1,
+    "title": "To be (am/is/are)",
+    "titleVi": "Động từ to be",
+    "level": "Beginner",
+    "explanation": "Động từ \"to be\" có nghĩa là \"là, thì, ở\". Ở hiện tại, nó có 3 dạng: am, is, are. Chọn dạng nào là tùy vào chủ ngữ đứng trước.",
+    "formula": [
+      "(+) I + am | He/She/It + is | You/We/They + are",
+      "(−) S + am/is/are + not + ...",
+      "(?) Am/Is/Are + S + ...?"
+    ],
+    "usage": [
+      "Giới thiệu tên, tuổi, nghề nghiệp: I am Lan. I am ten years old.",
+      "Miêu tả tính chất, cảm xúc: She is happy.",
+      "Nói vị trí: The book is on the desk.",
+      "Viết tắt: I'm, he's, she's, it's, you're, we're, they're; isn't, aren't."
+    ],
+    "examples": [
+      { "english": "I am a student.", "vietnamese": "Tôi là học sinh." },
+      { "english": "She is my best friend.", "vietnamese": "Cô ấy là bạn thân nhất của tôi." },
+      { "english": "They are in the classroom.", "vietnamese": "Họ đang ở trong lớp học." },
+      { "english": "Is he your brother? – Yes, he is.", "vietnamese": "Cậu ấy là anh trai bạn à? – Đúng vậy." }
+    ],
+    "mistakes": [
+      { "wrong": "I is a student.", "right": "I am a student.", "note": "Chủ ngữ I luôn đi với am." },
+      { "wrong": "They is happy.", "right": "They are happy.", "note": "Chủ ngữ số nhiều (they, we, you) dùng are." },
+      { "wrong": "She not is tired.", "right": "She is not tired.", "note": "Not đứng sau am/is/are." }
+    ]
+  },
+  {
+    "id": "present-simple",
+    "order": 2,
+    "title": "Present Simple",
+    "titleVi": "Thì hiện tại đơn",
+    "level": "Beginner",
+    "explanation": "Thì hiện tại đơn diễn tả thói quen, việc lặp đi lặp lại hằng ngày và sự thật hiển nhiên.",
+    "formula": [
+      "(+) I/You/We/They + V | He/She/It + V(s/es)",
+      "(−) S + do not (don't) / does not (doesn't) + V",
+      "(?) Do/Does + S + V?"
+    ],
+    "usage": [
+      "Thói quen hằng ngày: I get up at six.",
+      "Sự thật hiển nhiên: The sun rises in the east.",
+      "Lịch trình cố định: The bus leaves at 7 a.m.",
+      "Dấu hiệu: always, usually, often, sometimes, never, every day.",
+      "Thêm -es khi động từ tận cùng là o, s, x, ch, sh: go → goes, watch → watches."
+    ],
+    "examples": [
+      { "english": "She goes to school by bike.", "vietnamese": "Cô ấy đi học bằng xe đạp." },
+      { "english": "We play football every Sunday.", "vietnamese": "Chúng tôi chơi bóng đá mỗi Chủ nhật." },
+      { "english": "He doesn't like milk.", "vietnamese": "Cậu ấy không thích sữa." },
+      { "english": "Do you speak English?", "vietnamese": "Bạn có nói tiếng Anh không?" }
+    ],
+    "mistakes": [
+      { "wrong": "She go to school.", "right": "She goes to school.", "note": "He/She/It: động từ thêm s/es." },
+      { "wrong": "He doesn't likes milk.", "right": "He doesn't like milk.", "note": "Sau doesn't, động từ ở dạng nguyên mẫu." },
+      { "wrong": "Does she plays tennis?", "right": "Does she play tennis?", "note": "Trong câu hỏi với does, động từ không thêm s." }
+    ]
+  },
+  {
+    "id": "present-continuous",
+    "order": 3,
+    "title": "Present Continuous",
+    "titleVi": "Thì hiện tại tiếp diễn",
+    "level": "Beginner",
+    "explanation": "Thì hiện tại tiếp diễn diễn tả hành động đang xảy ra ngay lúc nói hoặc trong khoảng thời gian hiện tại.",
+    "formula": [
+      "(+) S + am/is/are + V-ing",
+      "(−) S + am/is/are + not + V-ing",
+      "(?) Am/Is/Are + S + V-ing?"
+    ],
+    "usage": [
+      "Hành động đang diễn ra: I am reading a book now.",
+      "Dấu hiệu: now, right now, at the moment, Look!, Listen!",
+      "Cách thêm -ing: write → writing (bỏ e), swim → swimming (gấp đôi phụ âm), play → playing."
+    ],
+    "examples": [
+      { "english": "Look! The baby is sleeping.", "vietnamese": "Nhìn kìa! Em bé đang ngủ." },
+      { "english": "We are learning English now.", "vietnamese": "Bây giờ chúng tôi đang học tiếng Anh." },
+      { "english": "Is it raining?", "vietnamese": "Trời có đang mưa không?" },
+      { "english": "He isn't watching TV.", "vietnamese": "Cậu ấy không đang xem tivi." }
+    ],
+    "mistakes": [
+      { "wrong": "She reading a book.", "right": "She is reading a book.", "note": "Không được bỏ am/is/are." },
+      { "wrong": "They are swiming.", "right": "They are swimming.", "note": "Swim → swimming (gấp đôi m)." },
+      { "wrong": "I am like ice cream.", "right": "I like ice cream.", "note": "Động từ chỉ cảm xúc như like, love, want thường không dùng ở thì tiếp diễn." }
+    ]
+  },
+  {
+    "id": "past-simple",
+    "order": 4,
+    "title": "Past Simple",
+    "titleVi": "Thì quá khứ đơn",
+    "level": "Elementary",
+    "explanation": "Thì quá khứ đơn diễn tả hành động đã xảy ra và kết thúc trong quá khứ.",
+    "formula": [
+      "To be: I/He/She/It + was | You/We/They + were",
+      "(+) S + V-ed / V cột 2 (động từ bất quy tắc)",
+      "(−) S + did not (didn't) + V",
+      "(?) Did + S + V?"
+    ],
+    "usage": [
+      "Hành động đã xong trong quá khứ: I visited my grandparents last week.",
+      "Dấu hiệu: yesterday, last night, last week, ago, in 2020.",
+      "Động từ bất quy tắc cần học thuộc: go → went, eat → ate, see → saw, have → had, buy → bought."
+    ],
+    "examples": [
+      { "english": "I watched a cartoon yesterday.", "vietnamese": "Hôm qua tôi đã xem phim hoạt hình." },
+      { "english": "We went to the beach last summer.", "vietnamese": "Mùa hè năm ngoái chúng tôi đã đi biển." },
+      { "english": "She didn't do her homework.", "vietnamese": "Cô ấy đã không làm bài tập về nhà." },
+      { "english": "Were you at home last night?", "vietnamese": "Tối qua bạn có ở nhà không?" }
+    ],
+    "mistakes": [
+      { "wrong": "I goed to school.", "right": "I went to school.", "note": "Go là động từ bất quy tắc: went." },
+      { "wrong": "She didn't went home.", "right": "She didn't go home.", "note": "Sau didn't dùng động từ nguyên mẫu." },
+      { "wrong": "They was happy.", "right": "They were happy.", "note": "They/We/You đi với were." }
+    ]
+  },
+  {
+    "id": "future-simple",
+    "order": 5,
+    "title": "Future Simple",
+    "titleVi": "Thì tương lai đơn",
+    "level": "Elementary",
+    "explanation": "Thì tương lai đơn dùng \"will\" để nói về việc sẽ xảy ra trong tương lai, quyết định ngay lúc nói, lời hứa hoặc dự đoán.",
+    "formula": [
+      "(+) S + will + V",
+      "(−) S + will not (won't) + V",
+      "(?) Will + S + V?"
+    ],
+    "usage": [
+      "Quyết định tức thời: It's cold. I will close the window.",
+      "Lời hứa: I will help you.",
+      "Dự đoán: It will rain tomorrow.",
+      "Dấu hiệu: tomorrow, next week, soon, in the future."
+    ],
+    "examples": [
+      { "english": "I will visit you tomorrow.", "vietnamese": "Ngày mai tôi sẽ đến thăm bạn." },
+      { "english": "She will be a doctor in the future.", "vietnamese": "Trong tương lai cô ấy sẽ là bác sĩ." },
+      { "english": "We won't be late.", "vietnamese": "Chúng tôi sẽ không đến muộn." },
+      { "english": "Will you come to my party?", "vietnamese": "Bạn sẽ đến bữa tiệc của mình chứ?" }
+    ],
+    "mistakes": [
+      { "wrong": "I will to go.", "right": "I will go.", "note": "Sau will là động từ nguyên mẫu, không có to." },
+      { "wrong": "She will goes home.", "right": "She will go home.", "note": "Sau will động từ không thêm s." },
+      { "wrong": "Will you are there?", "right": "Will you be there?", "note": "To be sau will là be." }
+    ]
+  },
+  {
+    "id": "present-perfect",
+    "order": 6,
+    "title": "Present Perfect",
+    "titleVi": "Thì hiện tại hoàn thành",
+    "level": "Intermediate",
+    "explanation": "Thì hiện tại hoàn thành nói về việc đã xảy ra nhưng không nêu thời điểm cụ thể, hoặc bắt đầu trong quá khứ và còn kéo dài đến hiện tại.",
+    "formula": [
+      "(+) I/You/We/They + have + V3 | He/She/It + has + V3",
+      "(−) S + have/has + not + V3",
+      "(?) Have/Has + S + V3?"
+    ],
+    "usage": [
+      "Kinh nghiệm: I have been to Ha Long Bay.",
+      "Kéo dài đến hiện tại: She has lived here for five years.",
+      "Vừa mới xảy ra: I have just finished my homework.",
+      "Dấu hiệu: just, already, yet, ever, never, for, since.",
+      "For + khoảng thời gian (for two years); since + mốc thời gian (since 2020)."
+    ],
+    "examples": [
+      { "english": "I have finished my homework.", "vietnamese": "Tôi đã làm xong bài tập về nhà." },
+      { "english": "She has never eaten sushi.", "vietnamese": "Cô ấy chưa bao giờ ăn sushi." },
+      { "english": "We have studied English since 2022.", "vietnamese": "Chúng tôi học tiếng Anh từ năm 2022." },
+      { "english": "Have you ever seen snow?", "vietnamese": "Bạn đã bao giờ nhìn thấy tuyết chưa?" }
+    ],
+    "mistakes": [
+      { "wrong": "She have finished.", "right": "She has finished.", "note": "He/She/It dùng has." },
+      { "wrong": "I have saw that film.", "right": "I have seen that film.", "note": "Dùng V3 (quá khứ phân từ): see → saw → seen." },
+      { "wrong": "I have lived here since three years.", "right": "I have lived here for three years.", "note": "Khoảng thời gian dùng for." }
+    ]
+  },
+  {
+    "id": "nouns",
+    "order": 7,
+    "title": "Nouns",
+    "titleVi": "Danh từ",
+    "level": "Beginner",
+    "explanation": "Danh từ là từ chỉ người, con vật, đồ vật, nơi chốn. Danh từ đếm được có dạng số ít và số nhiều; danh từ không đếm được không có dạng số nhiều.",
+    "formula": [
+      "Số nhiều thường: N + s (book → books)",
+      "N tận cùng s, x, ch, sh, o: + es (box → boxes, tomato → tomatoes)",
+      "Phụ âm + y → ies (baby → babies)",
+      "Bất quy tắc: man → men, child → children, foot → feet, tooth → teeth, mouse → mice"
+    ],
+    "usage": [
+      "Danh từ đếm được: a pen, two pens.",
+      "Danh từ không đếm được: water, milk, rice, bread, homework – không thêm s, không dùng a/an.",
+      "Hỏi số lượng: How many + danh từ đếm được? How much + danh từ không đếm được?"
+    ],
+    "examples": [
+      { "english": "There are three children in the park.", "vietnamese": "Có ba đứa trẻ trong công viên." },
+      { "english": "I have two boxes of pencils.", "vietnamese": "Tôi có hai hộp bút chì." },
+      { "english": "How much milk do you drink?", "vietnamese": "Bạn uống bao nhiêu sữa?" },
+      { "english": "How many books are there?", "vietnamese": "Có bao nhiêu quyển sách?" }
+    ],
+    "mistakes": [
+      { "wrong": "I have two childs.", "right": "I have two children.", "note": "Child có dạng số nhiều bất quy tắc là children." },
+      { "wrong": "I drink a milk.", "right": "I drink some milk.", "note": "Milk không đếm được, không dùng a." },
+      { "wrong": "How many water?", "right": "How much water?", "note": "Water không đếm được, dùng how much." }
+    ]
+  },
+  {
+    "id": "pronouns",
+    "order": 8,
+    "title": "Pronouns",
+    "titleVi": "Đại từ",
+    "level": "Beginner",
+    "explanation": "Đại từ dùng để thay thế danh từ, giúp câu không bị lặp từ. Đại từ nhân xưng có dạng chủ ngữ, tân ngữ, và có tính từ sở hữu đi kèm.",
+    "formula": [
+      "Chủ ngữ: I, you, he, she, it, we, they",
+      "Tân ngữ: me, you, him, her, it, us, them",
+      "Tính từ sở hữu: my, your, his, her, its, our, their",
+      "Đại từ sở hữu: mine, yours, his, hers, ours, theirs"
+    ],
+    "usage": [
+      "Đại từ chủ ngữ đứng đầu câu, trước động từ: She likes cats.",
+      "Đại từ tân ngữ đứng sau động từ hoặc giới từ: I like her. Come with me.",
+      "Tính từ sở hữu đứng trước danh từ: This is my bag.",
+      "Đại từ sở hữu đứng một mình: This bag is mine."
+    ],
+    "examples": [
+      { "english": "Tom is my friend. He is very funny.", "vietnamese": "Tom là bạn tôi. Cậu ấy rất vui tính." },
+      { "english": "Can you help me?", "vietnamese": "Bạn có thể giúp tôi không?" },
+      { "english": "This is their house.", "vietnamese": "Đây là nhà của họ." },
+      { "english": "Is this pen yours? – Yes, it's mine.", "vietnamese": "Cây bút này của bạn à? – Vâng, của tôi." }
+    ],
+    "mistakes": [
+      { "wrong": "Me am a student.", "right": "I am a student.", "note": "Đứng đầu câu làm chủ ngữ phải dùng I." },
+      { "wrong": "She loves he.", "right": "She loves him.", "note": "Sau động từ dùng đại từ tân ngữ." },
+      { "wrong": "This is mine book.", "right": "This is my book.", "note": "Trước danh từ dùng tính từ sở hữu my." }
+    ]
+  },
+  {
+    "id": "adjectives",
+    "order": 9,
+    "title": "Adjectives",
+    "titleVi": "Tính từ",
+    "level": "Elementary",
+    "explanation": "Tính từ dùng để miêu tả người, vật: to, nhỏ, đẹp, vui... Trong tiếng Anh, tính từ đứng TRƯỚC danh từ hoặc đứng sau động từ to be.",
+    "formula": [
+      "Tính từ + Danh từ: a big house",
+      "S + to be + Tính từ: The house is big.",
+      "Tính từ không thêm s ở số nhiều: two red apples"
+    ],
+    "usage": [
+      "Miêu tả kích thước: big, small, tall, short.",
+      "Miêu tả cảm xúc: happy, sad, angry, tired.",
+      "Miêu tả tính cách: kind, friendly, lazy, clever.",
+      "Đứng sau look, feel, seem, become: You look tired."
+    ],
+    "examples": [
+      { "english": "She has a beautiful dress.", "vietnamese": "Cô ấy có một chiếc váy đẹp." },
+      { "english": "My teacher is very kind.", "vietnamese": "Thầy giáo của tôi rất tốt bụng." },
+      { "english": "I feel happy today.", "vietnamese": "Hôm nay tôi cảm thấy vui." },
+      { "english": "They live in a small village.", "vietnamese": "Họ sống ở một ngôi làng nhỏ." }
+    ],
+    "mistakes": [
+      { "wrong": "I have a cat black.", "right": "I have a black cat.", "note": "Tính từ đứng trước danh từ (ngược với tiếng Việt)." },
+      { "wrong": "They are bigs.", "right": "They are big.", "note": "Tính từ không có dạng số nhiều." },
+      { "wrong": "She is very happily.", "right": "She is very happy.", "note": "Sau to be dùng tính từ, không dùng trạng từ." }
+    ]
+  },
+  {
+    "id": "adverbs",
+    "order": 10,
+    "title": "Adverbs",
+    "titleVi": "Trạng từ",
+    "level": "Elementary",
+    "explanation": "Trạng từ bổ nghĩa cho động từ (làm việc gì đó như thế nào) hoặc cho tính từ. Nhiều trạng từ được tạo bằng cách thêm -ly vào tính từ.",
+    "formula": [
+      "Tính từ + ly: quick → quickly, slow → slowly",
+      "y → ily: happy → happily, easy → easily",
+      "Bất quy tắc: good → well, fast → fast, hard → hard",
+      "Trạng từ tần suất: always > usually > often > sometimes > never"
+    ],
+    "usage": [
+      "Trạng từ cách thức thường đứng sau động từ hoặc sau tân ngữ: She sings beautifully.",
+      "Trạng từ tần suất đứng trước động từ thường, sau to be: I often walk to school. He is always late.",
+      "Very, really, quite đứng trước tính từ hoặc trạng từ: very fast."
+    ],
+    "examples": [
+      { "english": "He runs very fast.", "vietnamese": "Cậu ấy chạy rất nhanh." },
+      { "english": "Please speak slowly.", "vietnamese": "Xin hãy nói chậm lại." },
+      { "english": "She plays the piano well.", "vietnamese": "Cô ấy chơi đàn piano giỏi." },
+      { "english": "I usually get up early.", "vietnamese": "Tôi thường dậy sớm." }
+    ],
+    "mistakes": [
+      { "wrong": "She sings beautiful.", "right": "She sings beautifully.", "note": "Bổ nghĩa cho động từ sings cần trạng từ." },
+      { "wrong": "He plays football good.", "right": "He plays football well.", "note": "Trạng từ của good là well." },
+      { "wrong": "I go often to the library.", "right": "I often go to the library.", "note": "Trạng từ tần suất đứng trước động từ thường." }
+    ]
+  },
+  {
+    "id": "prepositions",
+    "order": 11,
+    "title": "Prepositions",
+    "titleVi": "Giới từ",
+    "level": "Elementary",
+    "explanation": "Giới từ cho biết vị trí (ở đâu) hoặc thời gian (khi nào). Các giới từ hay gặp nhất: in, on, at, under, next to, between, behind, in front of.",
+    "formula": [
+      "Thời gian: at + giờ (at 7 o'clock) | on + thứ/ngày (on Monday) | in + tháng/năm/mùa (in May, in 2025, in summer)",
+      "Vị trí: in (bên trong), on (bên trên, tiếp xúc), under (bên dưới)",
+      "next to (bên cạnh), between A and B (ở giữa), behind (phía sau), in front of (phía trước)"
+    ],
+    "usage": [
+      "Buổi trong ngày: in the morning, in the afternoon, in the evening, nhưng at night.",
+      "Địa điểm nhỏ, cụ thể: at home, at school; thành phố, quốc gia: in Ha Noi, in Viet Nam.",
+      "Ngày cụ thể: on my birthday, on 20th November."
+    ],
+    "examples": [
+      { "english": "The cat is under the table.", "vietnamese": "Con mèo ở dưới gầm bàn." },
+      { "english": "I was born in 2014.", "vietnamese": "Tôi sinh năm 2014." },
+      { "english": "We have English on Tuesday.", "vietnamese": "Chúng tôi có tiết tiếng Anh vào thứ Ba." },
+      { "english": "The bank is between the school and the park.", "vietnamese": "Ngân hàng nằm giữa trường học và công viên." }
+    ],
+    "mistakes": [
+      { "wrong": "I get up on 6 o'clock.", "right": "I get up at 6 o'clock.", "note": "Giờ cụ thể dùng at." },
+      { "wrong": "My birthday is on May.", "right": "My birthday is in May.", "note": "Tháng dùng in." },
+      { "wrong": "I live at Viet Nam.", "right": "I live in Viet Nam.", "note": "Quốc gia, thành phố dùng in." }
+    ]
+  },
+  {
+    "id": "articles",
+    "order": 12,
+    "title": "Articles (a/an/the)",
+    "titleVi": "Mạo từ a/an/the",
+    "level": "Beginner",
+    "explanation": "Mạo từ đứng trước danh từ. A/an dùng cho danh từ số ít đếm được khi nhắc đến lần đầu. The dùng khi người nghe đã biết rõ đó là vật nào.",
+    "formula": [
+      "a + từ bắt đầu bằng ÂM phụ âm: a book, a university",
+      "an + từ bắt đầu bằng ÂM nguyên âm (u, e, o, a, i): an apple, an hour",
+      "the + danh từ đã xác định: the sun, the book on the desk"
+    ],
+    "usage": [
+      "Nhắc lần đầu dùng a/an, nhắc lại dùng the: I have a dog. The dog is brown.",
+      "Vật duy nhất: the sun, the moon, the Earth.",
+      "Chọn a/an theo âm đọc, không theo chữ cái: an hour (h câm), a uniform (đọc /j/).",
+      "Không dùng mạo từ trước môn thể thao, bữa ăn: play football, have lunch."
+    ],
+    "examples": [
+      { "english": "I eat an apple every day.", "vietnamese": "Tôi ăn một quả táo mỗi ngày." },
+      { "english": "She is a teacher.", "vietnamese": "Cô ấy là giáo viên." },
+      { "english": "The moon is bright tonight.", "vietnamese": "Tối nay trăng sáng." },
+      { "english": "I bought a book. The book is about animals.", "vietnamese": "Tôi đã mua một quyển sách. Quyển sách nói về động vật." }
+    ],
+    "mistakes": [
+      { "wrong": "a orange", "right": "an orange", "note": "Orange bắt đầu bằng âm nguyên âm /ɒ/." },
+      { "wrong": "an uniform", "right": "a uniform", "note": "Uniform đọc là /ˈjuː.nɪ.fɔːm/, bắt đầu bằng âm /j/." },
+      { "wrong": "I play the football.", "right": "I play football.", "note": "Không dùng the trước tên môn thể thao." }
+    ]
+  },
+  {
+    "id": "comparisons",
+    "order": 13,
+    "title": "Comparisons",
+    "titleVi": "So sánh hơn và so sánh nhất",
+    "level": "Elementary",
+    "explanation": "Dùng so sánh hơn khi so sánh 2 người/vật, so sánh nhất khi so sánh từ 3 trở lên. Tính từ ngắn và tính từ dài có cách biến đổi khác nhau.",
+    "formula": [
+      "So sánh hơn (tính từ ngắn): S + be + adj-er + than + ...  (tall → taller)",
+      "So sánh hơn (tính từ dài): S + be + more + adj + than + ... (more beautiful)",
+      "So sánh nhất (ngắn): the + adj-est (the tallest)",
+      "So sánh nhất (dài): the most + adj (the most beautiful)",
+      "Bất quy tắc: good → better → the best | bad → worse → the worst"
+    ],
+    "usage": [
+      "Tính từ tận cùng phụ âm + y: happy → happier → the happiest.",
+      "Một nguyên âm + một phụ âm: big → bigger → the biggest.",
+      "So sánh bằng: as + adj + as (Lan is as tall as Mai)."
+    ],
+    "examples": [
+      { "english": "An elephant is bigger than a horse.", "vietnamese": "Con voi to hơn con ngựa." },
+      { "english": "This book is more interesting than that one.", "vietnamese": "Quyển sách này thú vị hơn quyển kia." },
+      { "english": "Nam is the tallest student in my class.", "vietnamese": "Nam là học sinh cao nhất lớp tôi." },
+      { "english": "Today is better than yesterday.", "vietnamese": "Hôm nay tốt hơn hôm qua." }
+    ],
+    "mistakes": [
+      { "wrong": "She is more tall than me.", "right": "She is taller than me.", "note": "Tall là tính từ ngắn: thêm -er." },
+      { "wrong": "This is the most good film.", "right": "This is the best film.", "note": "Good là tính từ bất quy tắc: the best." },
+      { "wrong": "He is taller that me.", "right": "He is taller than me.", "note": "So sánh hơn dùng than." }
+    ]
+  },
+  {
+    "id": "modal-verbs",
+    "order": 14,
+    "title": "Modal Verbs",
+    "titleVi": "Động từ khuyết thiếu",
+    "level": "Elementary",
+    "explanation": "Động từ khuyết thiếu (can, could, must, should, may) đứng trước động từ chính để diễn tả khả năng, sự cho phép, lời khuyên hoặc sự bắt buộc.",
+    "formula": [
+      "(+) S + modal + V (nguyên mẫu)",
+      "(−) S + modal + not + V (can't, mustn't, shouldn't)",
+      "(?) Modal + S + V?"
+    ],
+    "usage": [
+      "can: có thể, biết làm gì – I can swim.",
+      "could: có thể (quá khứ) hoặc hỏi lịch sự – Could you help me?",
+      "must: phải (bắt buộc) – You must wear a helmet.",
+      "mustn't: không được phép – You mustn't run in the classroom.",
+      "should: nên (lời khuyên) – You should drink more water.",
+      "may: có lẽ, xin phép – May I come in?"
+    ],
+    "examples": [
+      { "english": "I can ride a bike.", "vietnamese": "Tôi biết đi xe đạp." },
+      { "english": "You should go to bed early.", "vietnamese": "Bạn nên đi ngủ sớm." },
+      { "english": "Students must wear uniforms.", "vietnamese": "Học sinh phải mặc đồng phục." },
+      { "english": "May I use your pencil?", "vietnamese": "Mình có thể dùng bút chì của bạn được không?" }
+    ],
+    "mistakes": [
+      { "wrong": "She cans swim.", "right": "She can swim.", "note": "Động từ khuyết thiếu không thêm s." },
+      { "wrong": "You should to study.", "right": "You should study.", "note": "Sau động từ khuyết thiếu không dùng to." },
+      { "wrong": "He can plays guitar.", "right": "He can play guitar.", "note": "Động từ sau can ở dạng nguyên mẫu." }
+    ]
+  },
+  {
+    "id": "conditionals",
+    "order": 15,
+    "title": "Conditional Sentences",
+    "titleVi": "Câu điều kiện loại 0, 1, 2",
+    "level": "Intermediate",
+    "explanation": "Câu điều kiện gồm 2 vế: vế \"If\" nêu điều kiện, vế chính nêu kết quả. Mỗi loại dùng thì khác nhau.",
+    "formula": [
+      "Loại 0 (sự thật): If + S + V(s/es), S + V(s/es)",
+      "Loại 1 (có thể xảy ra): If + S + V(s/es), S + will + V",
+      "Loại 2 (không có thật ở hiện tại): If + S + V2/were, S + would + V"
+    ],
+    "usage": [
+      "Loại 0: If you heat ice, it melts.",
+      "Loại 1: If it rains tomorrow, we will stay at home.",
+      "Loại 2: If I were a bird, I would fly.",
+      "Ở loại 2, dùng were cho tất cả các ngôi: If I were you...",
+      "Vế If đứng đầu thì có dấu phẩy; đứng sau thì không cần."
+    ],
+    "examples": [
+      { "english": "If you mix red and white, you get pink.", "vietnamese": "Nếu trộn màu đỏ và trắng, bạn sẽ được màu hồng." },
+      { "english": "If you study hard, you will pass the exam.", "vietnamese": "Nếu bạn học chăm chỉ, bạn sẽ đỗ kỳ thi." },
+      { "english": "If I had a lot of money, I would buy a big house.", "vietnamese": "Nếu tôi có nhiều tiền, tôi sẽ mua một ngôi nhà lớn." },
+      { "english": "We will go swimming if it is sunny.", "vietnamese": "Chúng tôi sẽ đi bơi nếu trời nắng." }
+    ],
+    "mistakes": [
+      { "wrong": "If it will rain, we will stay home.", "right": "If it rains, we will stay home.", "note": "Vế If của loại 1 dùng hiện tại đơn, không dùng will." },
+      { "wrong": "If I was you, I would study more.", "right": "If I were you, I would study more.", "note": "Trong câu điều kiện loại 2 nên dùng were." },
+      { "wrong": "If I had wings, I will fly.", "right": "If I had wings, I would fly.", "note": "Loại 2 dùng would ở vế chính." }
+    ]
+  },
+  {
+    "id": "passive-voice",
+    "order": 16,
+    "title": "Passive Voice",
+    "titleVi": "Câu bị động",
+    "level": "Intermediate",
+    "explanation": "Câu bị động dùng khi muốn nhấn mạnh người/vật CHỊU tác động của hành động, hơn là người làm hành động.",
+    "formula": [
+      "Công thức chung: S + to be + V3 (+ by O)",
+      "Hiện tại đơn: am/is/are + V3 – English is spoken here.",
+      "Quá khứ đơn: was/were + V3 – The house was built in 1990.",
+      "Tương lai đơn: will be + V3 – The work will be done tomorrow."
+    ],
+    "usage": [
+      "Chủ động: Tom cleans the room. → Bị động: The room is cleaned by Tom.",
+      "Tân ngữ của câu chủ động trở thành chủ ngữ của câu bị động.",
+      "Có thể bỏ \"by + người\" khi không cần biết ai làm: My bike was stolen.",
+      "Động từ to be chia theo chủ ngữ mới và theo thì của câu gốc."
+    ],
+    "examples": [
+      { "english": "Rice is grown in Viet Nam.", "vietnamese": "Lúa được trồng ở Việt Nam." },
+      { "english": "This picture was painted by my sister.", "vietnamese": "Bức tranh này được vẽ bởi chị tôi." },
+      { "english": "The windows are cleaned every week.", "vietnamese": "Các cửa sổ được lau mỗi tuần." },
+      { "english": "A new school will be built next year.", "vietnamese": "Một ngôi trường mới sẽ được xây vào năm sau." }
+    ],
+    "mistakes": [
+      { "wrong": "The cake was make by my mom.", "right": "The cake was made by my mom.", "note": "Sau to be dùng V3: make → made." },
+      { "wrong": "The letters is sent every day.", "right": "The letters are sent every day.", "note": "Chủ ngữ số nhiều (the letters) dùng are." },
+      { "wrong": "English speaks in many countries.", "right": "English is spoken in many countries.", "note": "Tiếng Anh không tự nói được, phải dùng bị động." }
+    ]
+  }
+]
