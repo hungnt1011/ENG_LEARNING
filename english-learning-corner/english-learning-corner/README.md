@@ -6,7 +6,8 @@ Website tự học tiếng Anh miễn phí cho học sinh tiểu học và THCS:
 - **16 bài ngữ pháp** – giải thích tiếng Việt, công thức, cách dùng, ví dụ, lỗi sai thường gặp, bài tập.
 - **100 câu hỏi ngữ pháp** soạn sẵn + câu hỏi từ vựng tạo tự động từ dữ liệu (hàng trăm câu).
 - **7 dạng bài tập** – trắc nghiệm 4 đáp án, điền từ, nối từ, sắp xếp câu, chọn câu đúng, dịch Việt → Anh, nghe và chọn.
-- **Tiến độ** lưu bằng LocalStorage – biểu đồ, mục tiêu mỗi ngày, chuỗi ngày học, lịch sử, xóa dữ liệu.
+- **Nhiều người học** – mỗi học sinh có hồ sơ riêng (tên gọi + hình đại diện), với tiến độ, từ yêu thích, mục tiêu, điểm kiểm tra và lịch sử riêng. Đổi người học bất cứ lúc nào.
+- **Tiến độ** lưu bằng LocalStorage (mặc định) hoặc Supabase (tùy chọn, đồng bộ nhiều thiết bị) – biểu đồ, mục tiêu mỗi ngày, chuỗi ngày học, lịch sử, xóa dữ liệu.
 
 ## Công nghệ
  
@@ -24,11 +25,14 @@ english-learning-corner/
 ├── public/
 │   ├── favicon.svg
 │   └── _headers               # Header bảo mật & cache cho Cloudflare Pages
+├── .env.example               # Mẫu biến môi trường để bật Supabase (tùy chọn)
 ├── scripts/
 │   └── validate-data.mjs      # Kiểm tra dữ liệu JSON (npm run validate-data)
+├── supabase/
+│   └── schema.sql             # Bảng + bảo mật RLS cho chế độ Supabase (tùy chọn)
 └── src/
     ├── main.jsx               # Điểm khởi động React
-    ├── App.jsx                # Chọn trang theo đường dẫn
+    ├── App.jsx                # Đăng nhập (nếu có) → chọn hồ sơ → chọn trang theo đường dẫn
     ├── router.js              # Định tuyến bằng hash (#vocab-family, #grammar-past-simple...)
     ├── styles.css             # Toàn bộ giao diện (mobile first, có dark mode)
     ├── data/
@@ -38,8 +42,10 @@ english-learning-corner/
     │   └── questions.json     # 100 câu hỏi luyện tập ngữ pháp
     ├── services/
     │   ├── content.js         # Nạp dữ liệu bài học
-    │   ├── storage.js         # Lớp lưu trữ (LocalStorage, sẵn chỗ cho Supabase)
-    │   └── progress.jsx       # Quản lý tiến độ, mục tiêu, chuỗi ngày học
+    │   ├── storage.js         # Lớp lưu trữ: chọn adapter LocalStorage hoặc Supabase
+    │   ├── supabaseAdapter.js # Adapter Supabase (đăng nhập + REST API, không cần thư viện)
+    │   ├── profiles.jsx       # Quản lý hồ sơ người học, đăng nhập/đăng xuất
+    │   └── progress.jsx       # Tiến độ, mục tiêu, chuỗi ngày học của hồ sơ đang chọn
     ├── utils/
     │   ├── helpers.js         # Trộn, chấm điểm câu gõ tay, ngày tháng
     │   ├── speech.js          # Phát âm Text-to-Speech
@@ -52,6 +58,7 @@ english-learning-corner/
         ├── Home.jsx  Vocabulary.jsx  VocabTopic.jsx
         ├── Grammar.jsx  GrammarLesson.jsx
         ├── Practice.jsx  Quiz.jsx  Progress.jsx  NotFound.jsx
+        └── Profiles.jsx  Login.jsx   # Chọn/quản lý người học · Đăng nhập (Supabase)
 ```
 
 ## Chạy trên máy tính (localhost)
@@ -123,6 +130,7 @@ Trong project Pages → **Custom domains** → **Set up a custom domain**.
 
 - Mở URL trên máy tính và điện thoại (iPhone Safari, Android Chrome).
 - Học vài từ, làm một bài kiểm tra, tải lại trang → tiến độ vẫn còn.
+- Tạo hai hồ sơ, học với hồ sơ thứ nhất, bấm **Đổi** để chuyển sang hồ sơ thứ hai → tiến độ và điểm kiểm tra tách riêng.
 - Bấm nút loa để nghe phát âm (cần trình duyệt có giọng đọc tiếng Anh; trên Android có thể cần cài "Google Text-to-Speech").
 - Mở chế độ ẩn danh: tiến độ sẽ không được giữ sau khi đóng tab – đây là giới hạn của trình duyệt, website sẽ hiện thông báo nếu bộ nhớ bị chặn.
 
@@ -150,16 +158,39 @@ Chỉ cần sửa file JSON trong `src/data/`, sau đó chạy `npm run validate
 
 Với `fill`/`translate`, ghi các đáp án chấp nhận trong `"answers": [...]`. Khi chấm, website tự bỏ qua chữ hoa, dấu câu, khoảng trắng thừa và hiểu các dạng viết tắt (I'm = I am, don't = do not...).
 
+## Nhiều người học
+
+Lần đầu mở website sẽ hiện màn hình **"Ai đang học hôm nay?"** để tạo hồ sơ (chỉ cần tên gọi/biệt danh và chọn một hình đại diện). Mỗi hồ sơ có tiến độ, từ yêu thích, mục tiêu, điểm kiểm tra và lịch sử riêng.
+
+- Đổi người học: nút **Đổi** ở thanh bên (máy tính), nút hình đại diện ở góc trên (điện thoại), hoặc trong trang **Tiến độ học tập**.
+- Sửa tên/hình hoặc xóa hồ sơ: màn hình chọn người học → **Quản lý hồ sơ**. Xóa hồ sơ sẽ xóa toàn bộ tiến độ của hồ sơ đó.
+- **Đặt lại tiến độ** trong trang Tiến độ chỉ xóa dữ liệu của hồ sơ đang học.
+- Người đã dùng phiên bản cũ (một người học): tiến độ cũ được tự động chuyển thành hồ sơ **"Học sinh 1"**, có thể đổi tên.
+
 ## Quyền riêng tư
 
-- Không đăng ký tài khoản, không hỏi họ tên, số điện thoại, địa chỉ.
-- Không quảng cáo, không trò chuyện công khai, không gửi dữ liệu ra ngoài.
-- Tiến độ chỉ nằm trong LocalStorage của trình duyệt đang dùng (khóa `elc_progress_v1`); không đồng bộ giữa các thiết bị.
+- Không hỏi họ tên đầy đủ, số điện thoại, địa chỉ – hồ sơ chỉ cần tên gọi hoặc biệt danh.
+- Không quảng cáo, không trò chuyện công khai.
+- **Chế độ mặc định (LocalStorage):** không gửi dữ liệu ra ngoài. Hồ sơ và tiến độ chỉ nằm trên trình duyệt đang dùng (khóa `elc_profiles_v1`, `elc_active_profile_v1`, `elc_progress_v1:<id hồ sơ>`); không đồng bộ giữa các thiết bị.
+- **Chế độ Supabase (tùy chọn):** email của phụ huynh/giáo viên và tiến độ các hồ sơ được lưu trên Supabase; bảo mật bằng Row Level Security – mỗi tài khoản chỉ đọc được dữ liệu của mình.
 - Phông chữ tải từ Google Fonts; nếu bị chặn, website dùng phông hệ thống.
 
-## Mở rộng trong tương lai (Supabase Free)
+## Bật tài khoản online & đồng bộ nhiều thiết bị (Supabase Free – tùy chọn)
 
-Mọi thao tác đọc/ghi tiến độ đi qua `src/services/storage.js` (3 hàm `load`, `save`, `clear`). Để thêm tài khoản học sinh: tạo project Supabase miễn phí, bảng `progress(user_id uuid, data jsonb)`, viết `supabaseAdapter` theo ví dụ trong file và đổi `activeAdapter`. Dữ liệu bài học cũng có thể chuyển sang Supabase bằng cách sửa `src/services/content.js`.
+Khi bật, phụ huynh/giáo viên đăng nhập bằng email, rồi tạo hồ sơ cho từng học sinh; tiến độ được lưu trên máy chủ và dùng được trên mọi thiết bị.
+
+1. Tạo project miễn phí tại https://supabase.com.
+2. Vào **SQL Editor**, dán toàn bộ nội dung `supabase/schema.sql` và bấm **Run** (tạo bảng `profiles`, `progress` và chính sách bảo mật).
+3. Vào **Project Settings → API**, sao chép **Project URL** và khóa **anon public**.
+4. Chạy trên máy: sao chép `.env.example` thành `.env.local`, điền hai giá trị, rồi `npm run dev`.
+5. Trên Cloudflare Pages: **Settings → Environment variables**, thêm `VITE_SUPABASE_URL` và `VITE_SUPABASE_ANON_KEY`, rồi deploy lại.
+6. (Tùy chọn) **Authentication → Providers → Email**: tắt *Confirm email* nếu không muốn bắt xác nhận email khi tạo tài khoản; thêm địa chỉ website vào **Authentication → URL Configuration**.
+
+> Khóa *anon* được phép công khai trong mã nguồn (bảo mật dựa vào RLS). **Không bao giờ** dùng khóa `service_role` trên website.
+
+Không khai báo hai biến trên → website tự quay về chế độ LocalStorage. Lưu ý: hồ sơ cục bộ và hồ sơ Supabase là hai nơi lưu riêng, không tự chuyển dữ liệu qua lại.
+
+Dữ liệu bài học cũng có thể chuyển sang Supabase bằng cách sửa `src/services/content.js`.
 
 ## Giấy phép nội dung
 

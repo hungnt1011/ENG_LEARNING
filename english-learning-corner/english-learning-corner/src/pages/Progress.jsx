@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Trash2 } from 'lucide-react';
 import { useProgress } from '../services/progress.jsx';
+import { useProfiles } from '../services/profiles.jsx';
 import { grammar, vocabulary } from '../services/content.js';
 import { Bar, PageHead } from '../components/ui.jsx';
 import { addDays, formatDateVi, formatTime, todayKey } from '../utils/helpers.js';
@@ -24,6 +25,8 @@ function GoalInput({ label, value, options, onChange, unit, id }) {
 
 export default function Progress() {
   const { progress, stats, setGoals, resetAll } = useProgress();
+  const { activeProfile, leaveProfile, mode } = useProfiles();
+  const who = activeProfile ? `${activeProfile.avatar} ${activeProfile.name}` : '';
   const [confirming, setConfirming] = useState(false);
   const [resetDone, setResetDone] = useState(false);
 
@@ -49,7 +52,20 @@ export default function Progress() {
 
   return (
     <div className="progress-page">
-      <PageHead title="Tiến độ học tập" sub="Dữ liệu được lưu trên trình duyệt này (LocalStorage), không gửi đi đâu cả." />
+      <PageHead
+        title="Tiến độ học tập"
+        sub={
+          <>
+            Tiến độ riêng của <b>{who}</b>.{' '}
+            {mode === 'local'
+              ? 'Dữ liệu được lưu trên trình duyệt này (LocalStorage), không gửi đi đâu cả.'
+              : 'Dữ liệu được lưu trong tài khoản của bạn.'}{' '}
+            <button type="button" className="ghost small inline" onClick={leaveProfile}>
+              Đổi người học
+            </button>
+          </>
+        }
+      />
 
       <section className="stats">
         <div className="stat">
@@ -219,7 +235,10 @@ export default function Progress() {
 
       <section className="block danger">
         <h2>Xóa dữ liệu học tập</h2>
-        <p>Xóa toàn bộ tiến độ, điểm số, từ yêu thích và lịch sử trên trình duyệt này. Không thể hoàn tác.</p>
+        <p>
+          Xóa toàn bộ tiến độ, điểm số, từ yêu thích và lịch sử của <b>{who}</b>. Hồ sơ của người học khác không bị ảnh
+          hưởng. Không thể hoàn tác.
+        </p>
         {resetDone && <p className="notice soft">Đã xóa dữ liệu. Bắt đầu lại từ đầu nhé!</p>}
         {!confirming ? (
           <button type="button" className="btn danger" onClick={() => { setConfirming(true); setResetDone(false); }}>

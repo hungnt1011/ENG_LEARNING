@@ -1,15 +1,14 @@
 import { BarChart3, BookOpen, ClipboardCheck, Languages, PencilLine, Flame, Target, Trophy, Star } from 'lucide-react';
 import { useProgress } from '../services/progress.jsx';
+import { useProfiles } from '../services/profiles.jsx';
 import { categories, grammar, vocabulary, wordsOf } from '../services/content.js';
 import { href } from '../router.js';
 import { Bar, LevelTag } from '../components/ui.jsx';
 
-function greeting() {
+function greeting(name) {
   const h = new Date().getHours();
-  if (h < 11) return 'Chào buổi sáng!';
-  if (h < 14) return 'Chào buổi trưa!';
-  if (h < 18) return 'Chào buổi chiều!';
-  return 'Chào buổi tối!';
+  const part = h < 11 ? 'Chào buổi sáng' : h < 14 ? 'Chào buổi trưa' : h < 18 ? 'Chào buổi chiều' : 'Chào buổi tối';
+  return name ? `${part}, ${name}!` : `${part}!`;
 }
 
 const ACTIONS = [
@@ -22,6 +21,7 @@ const ACTIONS = [
 
 export default function Home() {
   const { progress, stats } = useProgress();
+  const { activeProfile } = useProfiles();
   const g = progress.goals;
 
   // Bài học đề xuất
@@ -47,7 +47,7 @@ export default function Home() {
     <div className="home">
       <section className="hero">
         <div className="hero-text">
-          <p className="hello">{greeting()} 👋</p>
+          <p className="hello">{greeting(activeProfile?.name)} 👋</p>
           <h1>Hôm nay mình học tiếng Anh nhé!</h1>
           <p>Mỗi ngày một chút: học từ mới, ôn ngữ pháp và làm một bài kiểm tra nhỏ.</p>
           <div className="hero-cta">

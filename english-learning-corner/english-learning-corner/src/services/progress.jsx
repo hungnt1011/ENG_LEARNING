@@ -1,7 +1,9 @@
-// Quản lý tiến độ học tập (React Context) + tự động lưu vào LocalStorage
+// Quản lý tiến độ học tập của từng hồ sơ (React Context) + tự động lưu qua lớp lưu trữ (storage.js)
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { activeAdapter } from './storage.js';
+import { useProfiles } from './profiles.jsx';
 import { addDays, todayKey } from '../utils/helpers.js';
+import { Splash } from '../components/ui.jsx';
 
 export const DEFAULT_GOALS = { words: 10, grammar: 1, quiz: 1 };
 
@@ -48,18 +50,34 @@ function addLog(p, text) {
 
 const ProgressContext = createContext(null);
 
-export function ProgressProvider({ children }) {
-  const [progress, setProgress] = useState(() => migrate(activeAdapter.load()));
-  const [storageOk] = useState(() => activeAdapter.available());
-  const first = useRef(true);
+// Tiến độ của MỘT hồ sơ. App.jsx đặt key={profileId} nên đổi hồ sơ là tạo lại provider từ đầu.
+export function ProgressProvider({ profileId, children }) {
+  const { storageOk, handleError } = useProfiles();
+  const [progress, setProgress] = useState(null); // null = đang tải
+  const loaded = useRef(null); // bản vừa tải về – không cần ghi lại
 
   useEffect(() => {
-    if (first.current) {
-      first.current = false;
-      return;
-    }
-    activeAdapter.save(progress);
-  }, [progress]);
+    let alive = true;
+    Promise.resolve()
+      .then(() => activeAdapter.loadProgress(profileId))
+      .then((data) => {
+        if (!alive) return;
+        const p = migrate(data);
+        loaded.current = p;
+        setProgress(p);
+      })
+      .catch((e) => alive && handleError(e));
+    return () => {
+      alive = false;
+    };
+  }, [profileId, handleError]);
+
+  useEffect(() => {
+    if (!progress || progress === loaded.current) return;
+    Promise.resolve()
+      .then(() => activeAdapter.saveProgress(profileId, progress))
+      .catch(handleError);
+  }, [progress, profileId, handleError]);
 
   // Đặt trạng thái của một từ: 'new' | 'learning' | 'mastered'
   const setWordStatus = useCallback((wordId, status, label) => {
@@ -160,12 +178,17 @@ export function ProgressProvider({ children }) {
     setProgress((p) => ({ ...p, goals: { ...p.goals, ...goals } }));
   }, []);
 
+  // Chỉ xóa tiến độ của hồ sơ đang học, không ảnh hưởng hồ sơ khác
   const resetAll = useCallback(() => {
-    activeAdapter.clear();
+    Promise.resolve()
+      .then(() => activeAdapter.clearProgress(profileId))
+      .catch(handleError);
     setProgress(emptyProgress());
-  }, []);
+  }, [profileId, handleError]);
 
-  const stats = useMemo(() => computeStats(progress), [progress]);
+  const stats = useMemo(() => (progress ? computeStats(progress) : null), [progress]);
+
+  if (!progress) return <Splash>Đang tải tiến độ học tập…</Splash>;
 
   const value = {
     progress,

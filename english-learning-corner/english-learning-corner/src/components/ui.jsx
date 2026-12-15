@@ -67,3 +67,13 @@ export function Segmented({ options, value, onChange, label }) {
     </div>
   );
 }
+
+// Màn hình chờ / thông báo toàn trang (đang tải, lỗi kết nối...)
+export function Splash({ children, action }) {
+  return (
+    <div className="splash" role="status">
+      <p>{children || 'Đang tải English Learning Corner…'}</p>
+      {action}
+    </div>
+  );
+}

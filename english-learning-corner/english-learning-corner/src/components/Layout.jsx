@@ -1,6 +1,7 @@
-import { BarChart3, BookOpen, ClipboardCheck, Home, Languages, PencilLine } from 'lucide-react';
+import { BarChart3, BookOpen, ClipboardCheck, Home, Languages, PencilLine, Users } from 'lucide-react';
 import { href, renav } from '../router.js';
 import { useProgress } from '../services/progress.jsx';
+import { useProfiles } from '../services/profiles.jsx';
 
 export const NAV = [
   { page: 'home', label: 'Trang chủ', short: 'Trang chủ', icon: Home },
@@ -11,7 +12,7 @@ export const NAV = [
   { page: 'progress', label: 'Tiến độ học tập', short: 'Tiến độ', icon: BarChart3 },
 ];
 
-function Logo() {
+export function Logo() {
   return (
     <a className="logo" href="#home" aria-label="English Learning Corner – Trang chủ">
       <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true">
@@ -29,10 +30,24 @@ function Logo() {
 
 export default function Layout({ page, children }) {
   const { stats, storageOk } = useProgress();
+  const { activeProfile, leaveProfile, mode } = useProfiles();
+  const who = activeProfile || { name: '', avatar: '🙂' };
   return (
     <div className="shell">
       <aside className="sidebar">
         <Logo />
+        <div className="side-profile">
+          <span className="profile-avatar" aria-hidden="true">
+            {who.avatar}
+          </span>
+          <div>
+            <small>Đang học</small>
+            <b title={who.name}>{who.name}</b>
+          </div>
+          <button type="button" className="ghost small" onClick={leaveProfile} title="Đổi người học">
+            <Users size={18} aria-hidden="true" /> Đổi
+          </button>
+        </div>
         <nav aria-label="Điều hướng chính">
           {NAV.map((n) => (
             <a key={n.page} href={href(n.page)} onClick={() => renav(href(n.page))} className={page === n.page ? 'active' : ''}>
@@ -52,23 +67,36 @@ export default function Layout({ page, children }) {
 
       <header className="topbar">
         <Logo />
-        <a href="#progress" className={`top-progress ${page === 'progress' ? 'active' : ''}`} aria-label="Tiến độ học tập">
-          <span aria-hidden="true">🔥</span> {stats.streak}
-          <BarChart3 size={20} aria-hidden="true" />
-        </a>
+        <div className="top-right">
+          <a href="#progress" className={`top-progress ${page === 'progress' ? 'active' : ''}`} aria-label="Tiến độ học tập">
+            <span aria-hidden="true">🔥</span> {stats.streak}
+            <BarChart3 size={20} aria-hidden="true" />
+          </a>
+          <button
+            type="button"
+            className="top-avatar"
+            onClick={leaveProfile}
+            aria-label={`Đổi người học (đang học: ${who.name})`}
+            title="Đổi người học"
+          >
+            {who.avatar}
+          </button>
+        </div>
       </header>
 
       <main className="content">
         {!storageOk && (
           <p className="notice">
-            Trình duyệt đang chặn bộ nhớ (LocalStorage), nên tiến độ sẽ mất khi tải lại trang. Hãy tắt chế độ ẩn danh
+            Trình duyệt đang chặn bộ nhớ (LocalStorage), nên hồ sơ và tiến độ sẽ mất khi tải lại trang. Hãy tắt chế độ ẩn danh
             hoặc cho phép lưu dữ liệu trang web.
           </p>
         )}
         {children}
         <footer className="foot">
-          English Learning Corner · Học miễn phí, không quảng cáo, không thu thập thông tin cá nhân. Tiến độ chỉ lưu
-          trên trình duyệt này.
+          English Learning Corner · Học miễn phí, không quảng cáo, không thu thập thông tin cá nhân.{' '}
+          {mode === 'local'
+            ? 'Tiến độ của từng người học chỉ lưu trên trình duyệt này.'
+            : 'Tiến độ của từng người học được lưu trong tài khoản của bạn.'}
         </footer>
       </main>
 

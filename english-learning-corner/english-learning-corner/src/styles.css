@@ -417,3 +417,69 @@ button, input, select { font: inherit; color: inherit; }
 .confirm { background: var(--coral-soft); border-radius: 14px; padding: 14px; }
 .confirm p { margin: 0; }
 .confirm .actions { margin-top: 10px; }
+
+/* ---------- Hồ sơ người học ---------- */
+.splash { min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 16px; padding: 24px; text-align: center; color: var(--ink-soft); }
+.profile-avatar {
+  flex: none; display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  background: var(--sun-soft); font-size: 26px; line-height: 1;
+}
+.top-right { display: flex; align-items: center; gap: 8px; }
+.top-avatar {
+  display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  border: 2px solid var(--line); background: var(--sun-soft); font-size: 24px; line-height: 1; cursor: pointer;
+}
+.side-profile { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 16px; background: var(--surface-2); }
+.side-profile > div { flex: 1; min-width: 0; }
+.side-profile small { display: block; color: var(--ink-soft); font-size: 13px; }
+.side-profile b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side-profile .ghost.small { padding: 0 8px; }
+.ghost.small.inline { min-height: 0; padding: 0; text-decoration: underline; }
+
+.profiles-screen { min-height: 100dvh; }
+.profiles-top {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  padding: 12px 16px; padding-top: max(12px, env(safe-area-inset-top));
+  background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.account { display: flex; align-items: center; gap: 4px; color: var(--ink-soft); font-size: 14px; }
+.account > span { max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profiles-main { max-width: 860px; margin: 0 auto; padding: 32px 16px 48px; text-align: center; }
+.profiles-main h1 { font-size: clamp(32px, 7vw, 48px); }
+.profiles-main .lead { color: var(--ink-soft); margin: 10px auto 24px; max-width: 56ch; }
+.profiles-main .block { text-align: left; }
+.profiles-main.auth { max-width: 520px; }
+.profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px; }
+@media (min-width: 640px) { .profile-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.profile-card {
+  display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: var(--radius);
+  background: var(--surface); border: 2px solid var(--line); box-shadow: var(--shadow);
+}
+.profile-card.editing { grid-column: 1 / -1; text-align: left; }
+.profile-card.add { align-items: center; justify-content: center; gap: 10px; border-style: dashed; cursor: pointer; color: var(--sky); font: inherit; font-weight: 800; min-height: 170px; }
+.profile-card.add .profile-avatar { background: var(--sky-soft); color: var(--sky); }
+.profile-pick {
+  display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 12px 6px;
+  border: 0; border-radius: 14px; background: transparent; color: var(--ink); cursor: pointer; font-size: 18px;
+}
+.profile-pick:hover:not(:disabled) { background: var(--surface-2); }
+.profile-pick:disabled { cursor: default; }
+.profile-pick b { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profile-card .profile-avatar, .profile-pick .profile-avatar { width: 84px; height: 84px; font-size: 50px; }
+.profile-tools { display: flex; justify-content: center; flex-wrap: wrap; }
+.profile-tools .del { color: var(--coral); }
+.profile-card .confirm { text-align: left; font-size: 15px; }
+.profile-card .confirm .btn { min-height: 44px; padding: 0 14px; }
+.profile-new { margin-top: 8px; }
+.manage-toggle { margin: 4px auto 0; }
+.profiles-note { color: var(--ink-soft); font-size: 14px; margin: 20px auto 0; max-width: 60ch; }
+.profile-form { display: grid; gap: 16px; margin-top: 12px; }
+.profile-form .actions { margin-top: 4px; }
+.field { display: grid; gap: 6px; font-weight: 700; }
+.avatar-pick { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.avatar-pick legend { font-weight: 700; margin-bottom: 6px; padding: 0; }
+.avatar-pick button {
+  width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--line); background: var(--surface);
+  font-size: 28px; line-height: 1; cursor: pointer;
+}
+.avatar-pick button.on { border-color: var(--sky); background: var(--sky-soft); box-shadow: 0 0 0 3px var(--sky-soft); }
