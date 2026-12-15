@@ -9,7 +9,9 @@ Website tự học tiếng Anh miễn phí cho học sinh tiểu học và THCS:
 - **Tiến độ** lưu bằng LocalStorage – biểu đồ, mục tiêu mỗi ngày, chuỗi ngày học, lịch sử, xóa dữ liệu.
 
 ## Công nghệ
+ 
 
+ 
 React 19 + Vite 6 · JavaScript · CSS thuần · Lucide Icons · Web Speech API (phát âm) · LocalStorage · dữ liệu JSON · Cloudflare Pages (miễn phí).
 
 ## Cấu trúc thư mục
